@@ -6,7 +6,8 @@ My portfolio site: [bonappel.com](https://bonappel.com). Built with React, Tailw
 
 ```bash
 npm install
-npm run dev
+npm run dev      # work on it
+npm run build    # production build in dist/, with the HTML pre-rendered for search engines
 ```
 
 ## How changes ship
